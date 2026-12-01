@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог — Аманат Строй</title>
+<meta name="description" content="Каталог: фанера, OSB, вагонка, ламинат, гипсокартон, шпаклёвки, профили, МДФ. Цены в сомах.">
+<meta name="theme-color" content="#12362A">
+<link rel="canonical" href="https://amanatstroy.com/catalog.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2312362A'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23F2A33A' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23F2A33A' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<header id="hd"></header>
+<main>
+<section style="padding-top:48px">
+  <div class="wrap">
+    <h2>Каталог материалов</h2>
+    <p class="sub">Цены указаны «от». Добавляйте позиции в заявку и отправляйте одним сообщением в WhatsApp.</p>
+    <div class="tb">
+      <input id="q" type="search" placeholder="Поиск: фанера, OSB, вагонка, ламинат" aria-label="Поиск по каталогу">
+      <select id="so" aria-label="Сортировка"><option value="">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="cnt" id="rc" aria-live="polite"></div>
+    <div class="grid" id="pg"></div>
+  </div>
+</section>
+</main>
+<footer id="ft"></footer>
+<script src="app.js"></script>
+</body>
+</html>
