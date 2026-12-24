@@ -1,129 +1,282 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Аманат Строй — строительные материалы в Кызыл-Киее</title>
-<meta name="description" content="Фанера, OSB, вагонка, ламинат, гипсокартон, шпаклёвки и профили. Оптом и в розницу, доставка по Кызыл-Киеу, калькулятор материалов.">
-<meta name="theme-color" content="#12362A">
-<link rel="canonical" href="https://amanatstroy.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2312362A'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23F2A33A' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23F2A33A' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="index.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HardwareStore","name":"Аманат Строй","url":"https://amanatstroy.com","telephone":"+996775853838","address":{"@type":"PostalAddress","streetAddress":"ул. Асаналиева, 5/6е","addressLocality":"Кызыл-Кие","addressCountry":"KG"},"openingHours":"Mo-Sa 08:00-18:00"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>АманатСтрой — стройматериалы в Кызыл-Кие</title>
+<meta name="claude:search" content="Сайт магазина стройматериалов АманатСтрой в Кызыл-Кие: каталог, калькулятор листов и заявка в WhatsApp. Крупная типографика и оранжевые линейные чертежи.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf9;--ink:#0c0c0c;--line:#0c0c0c1c;--o:#d4500a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171717;--ink:#f3f3f1;--line:#ffffff22}}
+:root[data-theme=dark]{--bg:#171717;--ink:#f3f3f1;--line:#ffffff22}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 'Inter Tight',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{display:flex;gap:36px;align-items:center;padding:18px 4vw}
+nav b{font-size:20px;margin-right:auto}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);border:0;border-radius:3px;padding:12px 20px;font:600 15px 'Inter Tight',sans-serif;cursor:pointer}
+h1,h2{text-transform:uppercase;font-weight:700;letter-spacing:-.035em;line-height:.93}
+h1{font-size:clamp(40px,9.6vw,150px);position:relative;z-index:1}
+h2{font-size:clamp(34px,5.6vw,82px);margin-bottom:56px}
+h1 span,h2 span{display:block}
+h1 span+span,h2 span+span{padding-left:.0em}
+h1 span:last-child,h2 span:last-child{padding-left:1em}
+.hero{position:relative;min-height:88vh;padding:8vh 4vw}
+.hero svg{position:absolute;right:-2vw;top:0;width:min(52vw,640px);height:100%;color:var(--o)}
+.note{font:13px/1.5 ui-monospace,monospace;text-transform:uppercase;max-width:30ch;margin:48px 0 28px;position:relative}
+section{padding:110px 4vw;border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.cols>div{padding:20px 20px 0 0}
+.cols h3{font-size:13px;opacity:.55;margin-bottom:12px}
+.item{display:flex;justify-content:space-between;width:100%;padding:16px 0;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:600 19px 'Inter Tight',sans-serif;text-align:left;cursor:pointer}
+.item small{display:block;font-size:13px;font-weight:400;opacity:.6}
+.item i{font-style:normal;font-size:24px}
+.item[aria-pressed=true]{color:var(--o)}
+.dark{background:#0c0c0c;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.dark svg{width:100%;max-height:520px;color:#fff}
+label{display:block;margin-bottom:18px}
+input,select{display:block;width:100%;margin-top:6px;padding:14px;background:#0c0c0c;color:#fff;border:1px solid #ffffff44;font:600 18px 'Inter Tight',sans-serif}
+output{display:block;font-size:clamp(56px,8vw,112px);font-weight:700;letter-spacing:-.04em;margin:12px 0}
+.dark .btn{background:var(--o);color:#fff}
+#cart{white-space:pre-line;margin-bottom:28px;max-width:50ch;font-size:19px}
+footer{background:#0c0c0c;color:#fff;padding:64px 4vw 0;overflow:hidden}
+footer .cols{border-color:#ffffff22;padding-bottom:40px}
+.mark{font-size:15.4vw;font-weight:700;line-height:.75;letter-spacing:-.05em;color:#ffffff2b;white-space:nowrap}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(max-width:800px){nav a:not(.btn){display:none}.cols{grid-template-columns:1fr 1fr}.dark{grid-template-columns:1fr}.hero svg{width:100%;height:52%;top:auto;bottom:0;right:0}.hero{padding-bottom:52vh}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+h1 span,h2 span{overflow:hidden;padding-top:.2em;margin-top:-.2em;padding-bottom:.08em}h1 em,h2 em{display:block;font-style:normal;transition:transform .9s cubic-bezier(.2,.8,.1,1)}
+h1 span+span em,h2 span+span em{transition-delay:.12s}h1 span:nth-child(3) em{transition-delay:.24s}
+.js h1:not(.in) em,.js h2:not(.in) em{transform:translateY(110%)}
+#stack g{transition:transform .25s ease-out}#stack polygon{animation:fall .8s both;animation-delay:calc(var(--i)*.11s)}
+@keyframes fall{from{opacity:0;transform:translateY(-220px)}}
+.band{background:var(--o);color:#fff;overflow:hidden;white-space:nowrap;padding:18px 0;font-size:34px;font-weight:700;text-transform:uppercase}
+.band div{display:inline-block;animation:run 22s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.tools button{background:none;border:1px solid var(--line);color:inherit;border-radius:3px;padding:10px 16px;font:600 14px 'Inter Tight',sans-serif;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.tools input{width:220px;margin:0 0 0 auto;padding:9px 12px;background:none;color:inherit;border-color:var(--line);font-size:15px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{border:1px solid var(--line);padding:18px;animation:up .6s both;animation-delay:calc(var(--n)*70ms);transition:border-color .2s}
+.card:hover{border-color:var(--o)}.card svg{width:100%;height:170px;color:var(--o);overflow:visible}
+.card g{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}.card:hover g{transform:translateY(calc(var(--i)*-6px))}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+.card h3{font-size:24px}.card p{font-size:14px;opacity:.65;min-height:44px}
+.buy{display:flex;gap:8px;margin-top:12px}.buy input{width:76px;margin:0;padding:8px;background:none;color:inherit;border-color:var(--line)}.buy .btn{flex:1}
+#wall polygon{stroke-dasharray:1;stroke-dashoffset:1;fill-opacity:0;transition:stroke-dashoffset 1.4s,fill-opacity .5s 1.2s;transition-delay:calc(var(--i)*.15s),calc(1s + var(--i)*.15s)}
+#wall.in polygon{stroke-dashoffset:0;fill-opacity:1}
+.js .mark{transform:translateY(100%);transition:transform 1.2s cubic-bezier(.2,.8,.1,1)}.js .mark.in{transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.curtain{position:fixed;inset:0;z-index:99;background:#0c0c0c;color:#fff;display:grid;place-items:center;font-size:clamp(32px,7vw,90px);font-weight:700;pointer-events:none;animation:lift .7s .9s cubic-bezier(.7,0,.2,1) forwards}
+.curtain span{animation:up .6s both}@keyframes lift{to{transform:translateY(-100%);visibility:hidden}}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:4px;width:100%;background:var(--o);transform-origin:0 0;transform:scaleX(0);z-index:20}
+#cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px;border:2px solid var(--o);border-radius:50%;pointer-events:none;z-index:50;opacity:0;transition:translate .12s ease-out,scale .2s}
+nav a:not(.btn){background:linear-gradient(var(--o),var(--o)) 0 100%/0 2px no-repeat;transition:background-size .3s}nav a:not(.btn):hover{background-size:100% 2px}
+.btn{box-shadow:inset 0 0 0 0 var(--o);transition:box-shadow .35s,translate .2s}.btn:hover{box-shadow:inset 0 -60px 0 0 var(--o);color:#fff}
+#n{display:inline-block}.bump{animation:bump .5s}@keyframes bump{40%{scale:2}}
+.dot{position:fixed;width:18px;height:18px;border-radius:50%;background:var(--o);z-index:60;pointer-events:none}
+#story{height:500vh;padding:0}.stick{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1fr 1.2fr;align-items:center;padding:70px 4vw 20px;gap:3vw}
+#room{width:100%;height:80vh;color:var(--o)}#room .s{opacity:0;transform:translateY(-90px);transition:.6s cubic-bezier(.3,1.4,.5,1)}#room .s.on{opacity:1;transform:none}
+#room.paint .gk{--f:#f4c3a0}#room .gk polygon{transition:fill .8s}
+#steps p{padding:14px 0 14px 18px;border-left:4px solid var(--line);opacity:.35;transition:.4s}#steps p.on{opacity:1;border-color:var(--o);translate:14px}#steps b{display:block;font-size:22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;font-size:18px}.stats b{display:block;font-size:clamp(48px,9vw,150px);letter-spacing:-.05em;line-height:1}
+.band.rev{background:#0c0c0c}.band.rev div{animation-direction:reverse}
+@keyframes up{from{opacity:0;translate:0 40px}}
+@media(max-width:800px){.stick{grid-template-columns:1fr;align-content:center}.stick h2{display:none}#room{height:42vh;order:-1}#steps p{padding:5px 0 5px 12px;font-size:13px}#steps b{font-size:16px}.stats{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.curtain,#cur{display:none}}
+
+h1 em,h2 em{white-space:nowrap}u{text-decoration:none;display:inline-block;transition:translate .7s cubic-bezier(.2,1.5,.4,1),rotate .7s,opacity .5s,color .2s;transition-delay:calc(var(--c)*45ms)}
+h1 u{transition-delay:calc(var(--c)*55ms + .3s)}.js h1:not(.in) u,.js h2:not(.in) u{translate:0 1em;rotate:18deg;opacity:0}u:hover{color:var(--o);translate:0 -.08em}
+#stack g{animation:wave 2.2s calc(var(--i)*.13s) ease-in-out infinite alternate}@keyframes wave{to{translate:0 -14px}}
+#float{position:fixed;inset:0;z-index:-1;pointer-events:none;color:var(--o);opacity:.3}#float svg{position:absolute;width:70px;animation:drift var(--t) ease-in-out infinite alternate}@keyframes drift{to{translate:40px -90px;rotate:200deg}}
+.rv{opacity:0;translate:-70px 0;transition:opacity .7s var(--d,0ms),translate .8s var(--d,0ms) cubic-bezier(.2,1.3,.4,1)}.rv.seen{opacity:1;translate:none}
+.row{display:flex;justify-content:space-between;padding:22px 0;border-top:1px solid var(--line);font-size:clamp(28px,5vw,64px);font-weight:700;text-transform:uppercase;background:linear-gradient(var(--o),var(--o)) no-repeat 0 0/0 100%}
+.row.seen{transition:background-size .4s,padding .3s,color .3s}.row:hover{background-size:100% 100%;padding-inline:28px;color:#fff}.row i{font-style:normal;transition:rotate .4s}.row:hover i{rotate:180deg}
+.how{position:relative;overflow:hidden}.how ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;padding:0;list-style:none}.how li{position:relative;padding-top:24px;font-size:18px}.how li b{display:block;font-size:24px}
+.how li::before{content:'';position:absolute;top:0;left:0;height:6px;width:0;background:var(--o);transition:width 1s calc(var(--d) + .3s)}.how li.seen::before{width:100%}
+.saw{position:absolute;width:min(46vw,480px);aspect-ratio:1;right:-8vw;top:-6vw;color:var(--o);animation:spin 18s linear infinite;pointer-events:none}.saw.side{top:8px;opacity:.5}@keyframes spin{to{rotate:360deg}}
+.shophead{position:relative;overflow:hidden;padding:90px 4vw 50px}.shophead h1{font-size:clamp(52px,14vw,220px)}
+#list .card{background:var(--bg);animation:up .7s calc(var(--n)*110ms) both}#list .card:nth-child(even){animation-name:upr}@keyframes upr{from{opacity:0;translate:0 -60px;rotate:6deg}}
+.card polygon{stroke-dasharray:1;animation:draw 1.6s calc(var(--n)*110ms + var(--i)*.1s) both}@keyframes draw{from{stroke-dashoffset:1;fill-opacity:0}}
+.card g{animation:float 1.6s calc(var(--i)*.2s) ease-in-out infinite alternate}@keyframes float{to{translate:0 calc(var(--i)*-5px - 3px)}}
+.tools button{animation:up .5s both;transition:scale .2s,background .3s}.tools button:hover{scale:1.1}
+#wipe{position:fixed;inset:0;background:var(--o);z-index:90;translate:0 101%;pointer-events:none}
+#mini{position:fixed;left:50%;bottom:18px;z-index:30;background:var(--o);color:#fff;padding:14px 24px;border-radius:40px;font-weight:700;translate:-50% 160%;visibility:hidden;transition:.5s cubic-bezier(.3,1.6,.5,1)}#mini.on{translate:-50% 0;visibility:visible}
+@media(prefers-reduced-motion:reduce){#float{display:none}}
+.shophead h1 span{padding-left:0}html,body{overflow-x:clip}
+
+[hidden]{display:none!important}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+#out p{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff22;padding:6px 0;animation:in .5s}#out b{font-size:36px}
+#cartbtn{display:inline!important}#open{margin-top:20px}#open::before{content:'';display:inline-block;width:10px;height:10px;border-radius:50%;background:#1f9d55;margin-right:8px;animation:pulse 1s infinite alternate}#open.closed::before{background:var(--o)}@keyframes pulse{to{scale:1.6;opacity:.4}}
+#veil{position:fixed;inset:0;background:#0009;z-index:44;opacity:0;visibility:hidden;transition:.4s}
+#drawer{position:fixed;inset:0 0 0 auto;width:min(460px,100%);background:var(--bg);z-index:45;display:flex;flex-direction:column;gap:12px;padding:calc(16px + env(safe-area-inset-top,0px)) 20px calc(16px + env(safe-area-inset-bottom,0px));translate:105% 0;visibility:hidden;transition:translate .6s cubic-bezier(.2,1.1,.3,1),visibility .6s}
+.open #drawer{translate:0;visibility:visible}.open #veil{opacity:1;visibility:visible}.open{overflow:hidden}
+.bar{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:24px}#x{background:none;border:0;color:inherit;font-size:22px;cursor:pointer}
+#road{flex:none;color:var(--o)}#truck{transition:translate .8s cubic-bezier(.5,0,.2,1)}#road.go circle{animation:spin .4s linear infinite;transform-box:fill-box;transform-origin:center}
+.step{flex:1;overflow:auto;display:none;padding:2px}.step.on{display:block;animation:in .45s}@keyframes in{from{opacity:0;translate:60px 0}}
+.it{display:flex;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);animation:in .5s;transition:.35s}.it b{margin-right:auto}.it span{min-width:56px;text-align:center}.it button{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:none;color:inherit;cursor:pointer}.it.bye{opacity:0;translate:100% 0}
+#drawer input,#drawer select{background:var(--bg);color:inherit;border:1px solid var(--line)}
+#drawer .chips input{position:absolute;opacity:0;width:1px}.chips label{margin-bottom:8px}.chips span{display:block;padding:14px;border:1px solid var(--line);border-radius:4px;cursor:pointer;transition:.3s}.chips input:checked+span{background:var(--o);color:#fff;translate:8px}.chips input:focus-visible+span{outline:3px solid var(--o)}
+#addr{margin:16px 0}.shake{animation:shake .4s 2}@keyframes shake{25%{translate:-8px}75%{translate:8px}}button:disabled{opacity:.4}
+</style>
 </head>
 <body>
-<header id="hd"></header>
-<main>
-<section class="hero">
-  <svg id="rings" viewBox="0 0 600 600" aria-hidden="true"></svg>
-  <div class="wrap hg">
-    <div>
-      <h1><span class="ln"><span style="--d:0">Дерево, плиты</span></span><span class="ln"><span style="--d:1">и отделка прямо</span></span><span class="ln"><span style="--d:2">со склада</span></span></h1>
-      <p>Фанера, OSB, вагонка, ламинат, гипсокартон и профили. Цены оптом и в розницу, доставка по Кызыл-Кие в день заказа или на следующий рабочий день.</p>
-      <div class="acts"><a href="catalog.html" class="btn">Открыть каталог</a><a href="#contacts" class="btn o">Оставить заявку</a></div>
-    </div>
-    <div class="calc">
-      <h3>Сколько материала нужно</h3>
-      <label for="cm">Материал</label><select id="cm"></select>
-      <div class="row">
-        <div><label for="ca">Площадь, м²</label><input id="ca" type="number" min="0" step="0.5" value="24" inputmode="decimal"></div>
-        <div><label for="cr">Запас</label><select id="cr"><option value="0">Без запаса</option><option value="5">5%</option><option value="10" selected>10%</option><option value="15">15%</option></select></div>
-      </div>
-      <div class="res"><div><small>Вам понадобится</small><b id="cu">—</b><small id="cs"></small></div><button class="btn s" id="cadd">В заявку</button></div>
-    </div>
-  </div>
-</section>
-
-<div class="mq" aria-hidden="true"><div id="mq"></div></div>
-
-<section>
-  <div class="wrap">
-    <div class="hh"><div><h2>Берут чаще всего</h2><p class="sub">Позиции, которые уходят со склада первыми.</p></div><a href="catalog.html" class="btn o s">Весь каталог</a></div>
-    <div class="track" id="hits"></div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2>Разделы каталога</h2>
-    <p class="sub">Откройте раздел — внутри поиск и сортировка по цене.</p>
-    <div class="cats" id="cats"></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Почему заказывают у нас</h2>
-    <div class="why">
-      <div><h3>Большой выбор</h3><p>Материалы для каркаса, пола, стен и потолка в одном месте.</p></div>
-      <div><h3>Всегда на складе</h3><p>Держим остатки и обновляем наличие, чтобы вы не ждали поставку.</p></div>
-      <div><h3>Быстрая доставка</h3><p>Привезём по городу в день заказа или на следующий рабочий день.</p></div>
-      <div><h3>Проверенные поставщики</h3><p>Работаем с производителями напрямую, поэтому держим честную цену.</p></div>
-      <div><h3>Оптовые условия</h3><p>Для бригад и строительных компаний считаем отдельно.</p></div>
-      <div><h3>Подскажем с выбором</h3><p>Поможем подобрать материал под задачу и бюджет.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2>Как заказать</h2>
-    <div class="steps">
-      <div><h3>Соберите заявку</h3><p>Посчитайте количество в калькуляторе и добавьте позиции из каталога.</p></div>
-      <div><h3>Отправьте нам</h3><p>Одной кнопкой в WhatsApp или через форму. Мы назовём точную цену и наличие.</p></div>
-      <div><h3>Получите материалы</h3><p>Заберите со склада или закажите доставку по городу.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="dark" id="about">
-  <div class="wrap two">
-    <div>
-      <h2>О нас</h2>
-      <p class="sub">Аманат Строй поставляет материалы для ремонта и строительства: от чернового пола до финишной отделки стен. Подскажем, что выбрать под вашу задачу.</p>
-    </div>
-    <div class="facts">
-      <div><div class="num" data-to="500" data-s="+">500+</div><span>наименований</span></div>
-      <div><div class="num" data-to="1000" data-s="+">1000+</div><span>клиентов</span></div>
-      <div><div class="num">1 день</div><span>доставка по городу</span></div>
-      <div><div class="num">Пн-Вс</div><span>с 8:00 до 18:00</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="contacts">
-  <div class="wrap two">
-    <div>
-      <h2>Контакты</h2>
-      <div class="ci">
-        <div><small>Адрес</small>г. Кызыл-Кия, ул. Асаналиева, 5/6е</div>
-        <div><small>Телефон</small><a href="tel:+996775853838">+996 775 853 838</a></div>
-      </div>
-      <div class="acts" style="margin-top:24px">
-        <a class="btn s" href="tel:+996775853838">Позвонить</a>
-        <a class="btn o s" href="https://wa.me/996775853838" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="btn o s" href="https://2gis.kg/kizyl-kia/geo/70030076913990963/72.136902,40.269518" target="_blank" rel="noopener">2GIS</a>
-      </div>
-      <iframe class="map" loading="lazy" title="Карта" src="https://www.openstreetmap.org/export/embed.html?bbox=72.1269%2C40.2635%2C72.1469%2C40.2755&amp;layer=mapnik&amp;marker=40.269518%2C72.136902"></iframe>
-    </div>
-    <div>
-      <h2>Оставить заявку</h2>
-      <p class="sub">Если в заявке уже есть материалы, они добавятся к сообщению.</p>
-      <form id="cf" novalidate>
-        <label for="name">Имя</label><input id="name" name="name" autocomplete="name" placeholder="Алексей">
-        <span class="err" id="e-name">Введите имя, минимум 2 буквы</span>
-        <label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+996 775 853 838">
-        <span class="err" id="e-phone">Введите номер телефона полностью</span>
-        <label for="message">Сообщение</label><textarea id="message" name="message" rows="4" placeholder="Какие материалы вас интересуют?"></textarea>
-        <span class="err" id="e-message">Напишите, что вам нужно</span>
-        <button class="btn" style="margin-top:16px" type="submit">Отправить заявку</button>
-      </form>
-      <div class="ok" id="ok">Заявка отправлена. Ответим в рабочее время.</div>
-    </div>
-  </div>
+<div class="curtain" aria-hidden="true"><span>АманатСтрой</span></div><div id="bar"></div><div id="cur"></div>
+<div id="float" aria-hidden="true"></div><div id="wipe"></div><a id="mini" href="#order"></a>
+<div id="veil"></div><aside id="drawer" role="dialog" aria-label="Корзина">
+<div class="bar"><b id="title"></b><button id="x" aria-label="Закрыть">✕</button></div>
+<svg id="road" viewBox="0 0 300 50" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 45H300" stroke-dasharray="8 6"/><g id="truck"><path d="M4 36V10H40V36ZM40 20H54L64 30V36H40"/><circle cx="16" cy="39" r="6" stroke-dasharray="7 3"/><circle cx="52" cy="39" r="6" stroke-dasharray="7 3"/></g></svg>
+<div class="step"><div id="items"></div><p id="empty">Корзина пустая. Добавьте товары из каталога или посчитайте комнату.</p><button class="btn" id="again">Повторить прошлый заказ</button></div>
+<div class="step"><div class="chips"><label><input type="radio" name="way" value="Доставка по Кызыл-Кие" checked><span>Доставка по Кызыл-Кие</span></label><label><input type="radio" name="way" value="Доставка за город" ><span>За город, условия уточним</span></label><label><input type="radio" name="way" value="Самовывоз" ><span>Самовывоз: ул. Асаналиева, 5/6е</span></label></div>
+<div id="addr"><label>Куда доставить<input id="street" placeholder="Село, улица, дом, ориентир"></label><button class="btn" id="geo">Прикрепить моё местоположение</button></div>
+<label>День<select id="day"><option>Сегодня</option><option>Завтра</option></select></label><label>Удобное время<select id="time"><option data-end="12">8:00–12:00</option><option data-end="15">12:00–15:00</option><option data-end="18">15:00–18:00</option></select></label></div>
+<div class="step"><label>Ваше имя<input id="name" autocomplete="name"></label><label>Телефон<input id="phone" type="tel" autocomplete="tel" placeholder="+996"></label><label>Комментарий<input id="note"></label><p id="done" hidden>Откроется WhatsApp. Нажмите там «Отправить», и мы подтвердим цену и наличие.</p></div>
+<div class="bar"><button class="btn" id="back">Назад</button><button class="btn" id="next">Оформить</button><a class="btn" id="send" href="#" target="_blank" rel="noopener">Отправить в WhatsApp</a></div></aside>
+<nav><b>АманатСтрой</b><a href="#shop">Каталог</a><a href="#calc">Калькулятор</a><a href="#contacts">Контакты</a><a id="cartbtn" href="#order">Корзина (<b id="n" style="font-size:inherit">0</b>)</a><a class="btn" href="tel:+996775853838">Позвонить</a></nav>
+<main id="home">
+<header class="hero">
+<h1><span><em>Всё для</em></span><span><em>стройки</em></span><span><em>и ремонта</em></span></h1>
+<p class="note">Листовые материалы и отделка по оптовым ценам. Кызыл-Кия, доставка в день заказа или на следующий рабочий день.</p>
+<a class="btn" href="#shop">Открыть каталог</a><p id="open"></p>
+<svg id="stack" viewBox="-280 -390 430 640" aria-hidden="true"></svg>
+</header>
+<div class="band" aria-hidden="true"><div id="band"></div></div>
+<section id="story"><div class="stick"><div><h2><span><em>Собираем</em></span><span><em>комнату</em></span></h2><div id="steps"></div></div><svg id="room" viewBox="-225 -270 450 530" aria-hidden="true"></svg></div></section>
+<section><div class="stats"><div><b data-to="500">0</b>наименований в ассортименте</div><div><b data-to="1000">0</b>клиентов</div><div><b data-to="1">0</b>день на доставку по городу</div></div></section>
+<section><h2><span><em>Что есть</em></span><span><em>на складе</em></span></h2><a class="row rv" style="--d:0ms" href="#shop">OSB<i>+</i></a><a class="row rv" style="--d:70ms" href="#shop">Фанера<i>+</i></a><a class="row rv" style="--d:140ms" href="#shop">МДФ<i>+</i></a><a class="row rv" style="--d:210ms" href="#shop">Гипсокартон<i>+</i></a><a class="row rv" style="--d:280ms" href="#shop">Профили<i>+</i></a><a class="row rv" style="--d:350ms" href="#shop">Шпаклёвки<i>+</i></a><a class="row rv" style="--d:420ms" href="#shop">Ламинат<i>+</i></a></section>
+<section class="how"><svg class="saw side"></svg><h2><span><em>Как</em></span><span><em>заказать</em></span></h2><ol><li class="rv" style="--d:0ms"><b>Соберите корзину</b>Выберите товары в каталоге.</li><li class="rv" style="--d:350ms"><b>Отправьте в WhatsApp</b>Мы назовём цену и наличие.</li><li class="rv" style="--d:700ms"><b>Получите доставку</b>Привезём по городу.</li></ol></section>
+<section class="dark" id="calc">
+<div><h2><span><em>Считаем</em></span><span><em>комнату</em></span></h2><div class="two"><label>Длина, м<input id="L" type="number" min="0" step="0.1" value="5"></label><label>Ширина, м<input id="W" type="number" min="0" step="0.1" value="4"></label><label>Высота, м<input id="H" type="number" min="0" step="0.1" value="2.7"></label><label>Окна и двери, м²<input id="O" type="number" min="0" step="0.1" value="4"></label></div><div id="out"></div><p style="margin:12px 0 20px;opacity:.7">Оценка с запасом 10%. Листы: OSB 1220×2440, гипсокартон 1200×2500 мм.</p><button class="btn" id="add"></button></div>
+<svg id="wall" viewBox="-40 -240 270 395" aria-hidden="true"></svg>
 </section>
 </main>
-<footer id="ft"></footer>
-<script src="app.js"></script>
+<main id="store" hidden><div class="shophead"><svg class="saw"></svg><h1><span><em>Каталог</em></span></h1></div><section id="catalog"><div class="tools" id="tools"><input id="q" type="search" placeholder="Поиск товара" aria-label="Поиск товара"></div><div id="list"></div></section></main>
+<div class="band rev" aria-hidden="true"><div id="band2"></div></div>
+
+<footer id="contacts">
+<div class="cols"><div><h3>Адрес</h3>г. Кызыл-Кия, ул. Асаналиева, 5/6е<br><a target="_blank" rel="noopener" href="https://2gis.kg/bishkek/geo/70030076913990963/72.136902,40.269518">Открыть в 2ГИС</a></div><div><h3>Часы работы</h3>Ежедневно с 8:00 до 18:00</div><div><h3>Телефон</h3><a href="tel:+996775853838">+996 775 853 838</a></div><div><h3>Почта</h3><a href="mailto:info@stroymat.kg">info@stroymat.kg</a></div></div>
+<div class="mark" aria-hidden="true">АМАНАТСТРОЙ</div>
+</footer>
+<script>
+document.documentElement.className='js';
+const $=id=>document.getElementById(id),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function box([x,y,z,w,d,h],i){const P=(a,b,c)=>((a-b)*.866).toFixed(1)+','+((a+b)*.5-c).toFixed(1),X=x+w,Y=y+d,Z=z+h;
+return `<g style="--i:${i}">`+[[P(x,y,Z),P(X,y,Z),P(X,Y,Z),P(x,Y,Z)],[P(X,y,z),P(X,Y,z),P(X,Y,Z),P(X,y,Z)],[P(x,Y,z),P(X,Y,z),P(X,Y,Z),P(x,Y,Z)]].map(f=>`<polygon pathLength="1" points="${f.join(' ')}" fill="var(--f,var(--bg))" stroke="currentColor"/>`).join('')+'</g>'}
+const many=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+$('stack').innerHTML=many(10,i=>box([0,0,i*18,150,300,10],i)).join('');
+const layers=[...$('stack').children];let mx=0;
+function move(){layers.forEach((g,i)=>g.style.transform=`translate(${mx*(i-5)*5}px,${-i*Math.min(scrollY,600)/30}px)`)}
+if(!calm){addEventListener('scroll',move,{passive:true});addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;move()})}
+$('wall').style.setProperty('--f','#0c0c0c');
+$('wall').innerHTML=[[0,0,0,248,20,8],...many(5,i=>[i*60,0,8,8,20,212]),[0,0,220,248,20,8],[0,24,4,120,8,220]].map(box).join('');
+const io=new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.2});
+document.querySelectorAll('h1,h2,#wall').forEach(e=>io.observe(e));io.observe(document.querySelector('footer .cols'));
+new IntersectionObserver(a=>a[0].isIntersecting&&document.querySelector('.mark').classList.add('in')).observe(document.querySelector('footer .cols'));
+$('band').innerHTML='OSB / Фанера / МДФ / Гипсокартон / Профили / Шпаклёвки / Ламинат / '.repeat(4);
+
+// Каталог: название, раздел, описание, цена в сомах (null = по запросу), чертёж
+const ITEMS=[
+['OSB','Плиты','Черновой пол, стены и крыша',null,many(4,i=>[0,0,i*14,70,100,8])],
+['Фанера','Плиты','Пол, мебель и опалубка',null,many(6,i=>[0,0,i*9,70,100,4])],
+['МДФ','Плиты','Мебель и внутренняя отделка',null,many(2,i=>[0,0,i*26,70,100,15])],
+['Гипсокартон','Стены','Перегородки и потолки',null,many(3,i=>[i*20,0,0,6,90,70])],
+['Профили','Стены','Каркас под гипсокартон',null,many(5,i=>[i*16,0,0,7,110,10])],
+['Шпаклёвки','Отделка','Выравнивание перед финишной отделкой',null,many(2,i=>[i*3,i*4,i*30,50,70,22])],
+['Ламинат','Полы','Чистовое покрытие пола',null,many(5,i=>[i*16,i%2*14,0,14,90,5])]];
+const picked=new Map();let tab='Все',calc='',count=0;
+function cart(){document.dispatchEvent(new Event('cart'))}
+function show(){const q=$('q').value.toLowerCase(),f=ITEMS.filter(x=>(tab=='Все'||x[1]==tab)&&x[0].toLowerCase().includes(q));
+$('list').innerHTML=f.length?'':'Ничего не найдено. Напишите нам в WhatsApp, подскажем.';
+f.forEach(([n,g,d,p,b],k)=>{const c=document.createElement('article');c.className='card';c.style.setProperty('--n',k);
+c.innerHTML=`<svg viewBox="-100 -65 190 165" aria-hidden="true">${b.map(box).join('')}</svg><h3>${n}</h3><p>${d}</p><b>${p?'от '+p+' сом':'Цена по запросу'}</b><div class="buy"><input type="number" min="1" value="${picked.get(n)||1}" aria-label="Количество"><button class="btn">${picked.has(n)?'Обновить':'В корзину'}</button></div>`;
+const btn=c.querySelector('button');btn.onclick=()=>{picked.set(n,Math.max(1,Math.floor(c.querySelector('input').value)||1));btn.textContent='Добавлено';cart()};$('list').append(c)})}
+['Все','Плиты','Стены','Отделка','Полы'].forEach(t=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',t==tab);
+b.onclick=()=>{tab=t;document.querySelectorAll('#tools button').forEach(x=>x.setAttribute('aria-pressed',x==b));show()};$('tools').insertBefore(b,$('q'))});
+$('q').oninput=show;
+let need;
+function run(){const v=i=>Math.max(0,+$(i).value||0),fl=v('L')*v('W'),wl=Math.max(0,2*(v('L')+v('W'))*v('H')-v('O'));
+need={OSB:Math.ceil(fl*1.1/2.9768),'Гипсокартон':Math.ceil(wl*1.1/3),'Ламинат':Math.ceil(fl*1.1)};
+$('out').innerHTML=`<p>OSB на пол<b>${need.OSB} шт.</b></p><p>Гипсокартон на стены<b>${need['Гипсокартон']} шт.</b></p><p>Ламинат<b>${need['Ламинат']} м²</b></p>`;$('add').textContent='Добавить всё в корзину'}
+['L','W','H','O'].forEach(i=>$(i).oninput=run);
+$('add').onclick=()=>{for(const[k,q]of Object.entries(need))if(q)picked.set(k,q);cart();show();$('add').textContent='Добавлено в корзину'};
+show();run();cart();
+
+const floor=many(4,i=>[(i%2)*120,(i>>1)*120,0,120,120,8]),
+frame=[...many(5,i=>[0,i*58.5,8,10,6,180]),...many(4,i=>[(i+1)*58.5,0,8,6,10,180]),[0,0,188,10,240,6],[0,0,188,240,10,6]],
+boards=[...many(3,i=>[10,i*80,8,6,80,186]),...many(3,i=>[16+i*74.6,10,8,74.6,6,186])],
+planks=many(8,i=>[16,16+i*28,8,224,28,4]);
+const part=(a,n,c='')=>a.map((b,i)=>`<g class="s ${c}" data-s="${n}" style="transition-delay:${i*60}ms">${box(b,i)}</g>`).join('');
+$('room').innerHTML=part(floor,1)+part(frame,2)+part(boards,3,'gk')+part(planks,5);
+$('steps').innerHTML=[['Черновой пол','OSB ложится основанием'],['Каркас','Профили держат стены и углы'],['Стены','Гипсокартон закрывает каркас'],['Отделка','Шпаклёвка выравнивает швы'],['Чистовой пол','Ламинат завершает комнату']].map(([a,b],i)=>`<p><b>${i+1}. ${a}</b>${b}</p>`).join('');
+function scrolled(){const r=$('story').getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))),st=r.top<innerHeight*.5?1+Math.min(4,Math.floor(p*5)):0;
+document.querySelectorAll('#room .s').forEach(g=>g.classList.toggle('on',g.dataset.s<=st));$('room').classList.toggle('paint',st>=4);
+[...$('steps').children].forEach((e,i)=>e.classList.toggle('on',i==st-1));
+$('bar').style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`;
+if(!calm)document.querySelectorAll('.band').forEach((b,i)=>b.style.translate=((scrollY%600)/600-.5)*(i?-30:30)+'px')}
+addEventListener('scroll',scrolled,{passive:true});scrolled();
+$('band2').innerHTML='Оптовые цены / Доставка по городу / Ежедневно с 8:00 до 18:00 / '.repeat(4);
+const seen=new IntersectionObserver(a=>a.forEach(e=>{if(!e.isIntersecting)return;seen.unobserve(e.target);const el=e.target,to=+el.dataset.to,t0=performance.now();
+(function f(t){const k=calm?1:Math.min(1,Math.max(0,(t-t0)/1400));el.textContent=Math.round(to*(1-(1-k)**3))+(to>1?'+':'');if(k<1)requestAnimationFrame(f)})(t0)}));
+document.querySelectorAll('[data-to]').forEach(e=>seen.observe(e));
+if(!calm&&matchMedia('(pointer:fine)').matches){let last;
+addEventListener('pointermove',e=>{$('cur').style.opacity=1;$('cur').style.translate=e.clientX+'px '+e.clientY+'px';
+const t=e.target.closest('.card,.btn');$('cur').style.scale=t?1.8:1;
+if(last&&last!=t){last.style.transform='';last.style.translate=''}last=t;if(!t)return;
+const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+if(t.matches('.card'))t.style.transform=`perspective(700px) rotateX(${-y*9}deg) rotateY(${x*9}deg)`;else t.style.translate=x*10+'px '+y*8+'px'})}
+addEventListener('click',e=>{const b=e.target.closest('.buy .btn,#add');if(!b||calm)return;
+const d=document.body.appendChild(Object.assign(document.createElement('i'),{className:'dot'})),r=b.getBoundingClientRect(),t=$('n').getBoundingClientRect();
+d.animate([{left:r.left+r.width/2+'px',top:r.top+'px'},{left:t.left+'px',top:t.top+'px',scale:.3}],{duration:700,easing:'cubic-bezier(.5,-.3,.6,1)'}).onfinish=()=>{d.remove();$('n').classList.remove('bump');void $('n').offsetWidth;$('n').classList.add('bump')}});
+
+document.querySelectorAll('h1 em,h2 em').forEach((e,n)=>e.innerHTML=[...e.textContent].map((c,i)=>c==' '?' ':`<u style="--c:${i}">${c}</u>`).join(''));
+$('float').innerHTML=many(12,i=>`<svg viewBox="-90 -40 180 130" style="left:${(i*37)%96}%;top:${(i*53)%92}%;--t:${5+i%5}s">${box([0,0,0,60,90,12],0)}</svg>`).join('');
+const teeth=many(96,i=>{const a=i/96*Math.PI*2,r=i%3==0?98:i%3==1?86:88;return (Math.cos(a)*r).toFixed(1)+','+(Math.sin(a)*r).toFixed(1)}).join(' ');
+document.querySelectorAll('.saw').forEach(e=>{e.setAttribute('viewBox','-100 -100 200 200');e.setAttribute('aria-hidden','true');
+e.innerHTML=`<g fill="none" stroke="currentColor" stroke-width=".6"><polygon points="${teeth}"/><circle r="70"/><circle r="66" stroke-dasharray="3 5"/><circle r="16"/>${many(6,i=>`<path d="M0 26Q22 40 14 62" transform="rotate(${i*60})"/>`).join('')}</g>`});
+const rvo=new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('seen')),{threshold:.15});
+document.querySelectorAll('.stats>div,footer .cols>div,#calc label,#cart,.note').forEach((e,i)=>{e.classList.add('rv');e.style.setProperty('--d',(i%4)*120+'ms')});
+document.querySelectorAll('.rv').forEach(e=>rvo.observe(e));
+new MutationObserver(()=>{const n=+$('n').textContent;$('mini').textContent='Корзина: '+n;$('mini').classList.toggle('on',n>0)}).observe($('n'),{childList:true});
+let inShop=false;
+function go(shop,then){const swap=()=>{inShop=shop;$('home').hidden=shop;$('store').hidden=!shop;then();scrolled()};
+if(shop==inShop||calm){swap();return}
+$('wipe').animate([{translate:'0 101%'},{translate:'0 0',offset:.45},{translate:'0 0',offset:.55},{translate:'0 -101%'}],{duration:1000,easing:'ease-in-out'});setTimeout(swap,500)}
+function route(){const x=location.hash;if(x=='#order'||x=='#contacts')return;
+go(x=='#shop',()=>{const t=x&&x!='#shop'&&document.querySelector(x);if(t)t.scrollIntoView();else window.scrollTo({top:0,behavior:'instant'})})}
+addEventListener('hashchange',route);route();
+
+const unit=n=>n=='Ламинат'?'м²':'шт.',hour=()=>new Date(Date.now()+216e5).getUTCHours();let geo='',cur=0;
+const keep=(k,v)=>{try{if(v)localStorage.setItem(k,JSON.stringify(v));else return JSON.parse(localStorage.getItem(k))||[]}catch{}return[]};
+function draw(){const el=$('items');[...el.children].forEach(r=>{if(!picked.has(r.dataset.n)&&!r.classList.contains('bye')){r.classList.add('bye');setTimeout(()=>r.remove(),350)}});
+picked.forEach((q,n)=>{let r=el.querySelector(`[data-n="${n}"]:not(.bye)`);if(!r){r=document.createElement('div');r.className='it';r.dataset.n=n;r.innerHTML=`<b>${n}</b><button data-a="-1" aria-label="Меньше">−</button><span></span><button data-a="1" aria-label="Больше">+</button><button data-a="0" aria-label="Удалить">✕</button>`;el.append(r)}
+const v=r.querySelector('span'),t=q+' '+unit(n);if(v.textContent!=t){v.textContent=t;v.animate([{scale:1.6,color:'#d4500a'},{scale:1}],350)}})}
+function state(){$('next').disabled=!picked.size;$('empty').hidden=picked.size>0;$('again').hidden=picked.size>0||!keep('am-last').length}
+function setStep(i){cur=i;document.querySelectorAll('.step').forEach((e,k)=>e.classList.toggle('on',k==i));
+$('truck').style.translate=[0,115,230][i]+'px';$('road').classList.add('go');setTimeout(()=>$('road').classList.remove('go'),800);
+$('back').hidden=!i;$('next').hidden=i==2;$('send').hidden=i!=2;$('next').textContent=i?'Дальше':'Оформить';$('title').textContent=['Корзина','Доставка','Контакты'][i];state()}
+const openCart=v=>{document.documentElement.classList.toggle('open',v);if(v){setStep(0);setTimeout(()=>$('x').focus(),100)}};
+const shake=i=>{const e=$(i);e.classList.remove('shake');void e.offsetWidth;e.classList.add('shake');e.focus()};
+$('cartbtn').onclick=$('mini').onclick=e=>{e.preventDefault();openCart(true)};$('x').onclick=$('veil').onclick=()=>openCart(false);
+addEventListener('keydown',e=>e.key=='Escape'&&openCart(false));
+$('items').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=b.parentNode.dataset.n,a=+b.dataset.a;a?picked.set(n,Math.max(1,picked.get(n)+a)):picked.delete(n);cart();show()};
+$('again').onclick=()=>{keep('am-last').forEach(([n,q])=>picked.set(n,q));cart();show()};
+const way=()=>document.querySelector('[name=way]:checked').value;
+document.querySelectorAll('[name=way]').forEach(r=>r.onchange=()=>$('addr').hidden=way()=='Самовывоз');
+function slots(){const h=hour(),d=$('day'),t=$('time');d.options[0].disabled=h>=17;if(h>=17)d.value='Завтра';
+[...t.options].forEach(o=>o.disabled=d.value=='Сегодня'&&h>=o.dataset.end-1);if(t.selectedIndex<0||t.selectedOptions[0].disabled)t.selectedIndex=[...t.options].findIndex(o=>!o.disabled)}
+$('day').onchange=slots;slots();
+$('next').onclick=()=>{if(cur==1&&way()!='Самовывоз'&&!$('street').value.trim()&&!geo)return shake('street');setStep(cur+1)};$('back').onclick=()=>setStep(cur-1);
+$('geo').onclick=()=>{const b=$('geo'),fail=()=>b.textContent='Не получилось, впишите адрес';if(!navigator.geolocation)return fail();b.textContent='Определяем…';
+navigator.geolocation.getCurrentPosition(p=>{geo='https://maps.google.com/?q='+p.coords.latitude.toFixed(5)+','+p.coords.longitude.toFixed(5);b.textContent='Точка на карте добавлена'},fail,{timeout:8000})};
+$('send').onclick=e=>{const bad=$('name').value.trim().length<2?'name':$('phone').value.replace(/\D/g,'').length<9?'phone':!picked.size?'x':'';if(bad){e.preventDefault();return shake(bad)}
+$('send').href='https://wa.me/996775853838?text='+encodeURIComponent(['Здравствуйте! Заказ с сайта:',...[...picked].map(([n,q])=>`• ${n}: ${q} ${unit(n)}`),'Получение: '+way(),way()!='Самовывоз'&&'Адрес: '+$('street').value+' '+geo,'Когда: '+$('day').value+', '+$('time').value,'Имя: '+$('name').value,'Телефон: '+$('phone').value,$('note').value&&'Комментарий: '+$('note').value,'Подтвердите, пожалуйста, цену и наличие.'].filter(Boolean).join('\n'));
+keep('am-last',[...picked]);$('done').hidden=false};
+const isOpen=hour()>=8&&hour()<18;$('open').textContent=isOpen?'Сейчас открыто, работаем до 18:00':'Сейчас закрыто, откроемся в 8:00';$('open').classList.toggle('closed',!isOpen);
+document.addEventListener('cart',()=>{$('n').textContent=picked.size;keep('am-cart',[...picked]);draw();state()});
+keep('am-cart').forEach(([n,q])=>picked.set(n,q));cart();show();setStep(0);
+</script>
 </body>
 </html>
